@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ワールドカップ代表ユニフォーム販売</title>
+
+<style>
+body{
+    margin:0;
+    font-family:-apple-system,BlinkMacSystemFont;
+    background:#070b18;
+    color:#fff;
+}
+
+.top{
+    background:#ff2d2d;
+    text-align:center;
+    padding:8px;
+    font-size:13px;
+    font-weight:bold;
+}
+
+.container{padding:16px;}
+
+h1{
+    font-size:20px;
+    text-align:center;
+    color:#ffd700;
+}
+
+.sub{
+    text-align:center;
+    font-size:13px;
+    color:#aaa;
+}
+
+/* 价格 */
+.price-box{
+    background:linear-gradient(135deg,#1a2238,#0f1428);
+    padding:16px;
+    border-radius:12px;
+    text-align:center;
+    margin-top:12px;
+}
+
+.price{
+    font-size:30px;
+    color:#00ff99;
+    font-weight:bold;
+}
+
+/* LINE按钮 */
+.line{
+    display:block;
+    background:#06C755;
+    padding:14px;
+    margin-top:12px;
+    border-radius:10px;
+    text-align:center;
+    color:#fff;
+    font-weight:bold;
+    text-decoration:none;
+}
+
+/* 表单 */
+.box{
+    background:#111827;
+    padding:14px;
+    border-radius:12px;
+    margin-top:12px;
+}
+
+label{
+    font-size:12px;
+    color:#bbb;
+}
+
+select,input{
+    width:100%;
+    padding:12px;
+    margin:8px 0 12px;
+    border-radius:8px;
+    border:none;
+}
+
+/* 支付按钮 */
+.pay{
+    width:100%;
+    padding:16px;
+    margin-top:12px;
+    background:linear-gradient(90deg,#ff4d4d,#ff9900);
+    border:none;
+    border-radius:10px;
+    color:#fff;
+    font-size:18px;
+    font-weight:bold;
+}
+
+.safe{
+    font-size:11px;
+    text-align:center;
+    color:#777;
+    margin-top:10px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="top">⚠ 本日限定｜在庫残りわずか（即発送対応）</div>
+
+<div class="container">
+
+<h1>⚽ ワールドカップ代表ユニフォーム</h1>
+<div class="sub">ホーム＋アウェイ 2枚セット ¥5,000</div>
+
+<div class="price-box">
+<div class="price">¥5,000</div>
+</div>
+
+<!-- LINE高转化入口 -->
+<a class="line" href="https://line.me/R/ti/p/@jbd775">
+💬 LINEで在庫確認・サイズ相談（最速対応）
+</a>
+
+<div class="box">
+
+<label>① チーム選択（48チーム）</label>
+<select>
+
+    <!-- 日本优先 -->
+    <option>日本</option>
+
+    <!-- AFC -->
+    <option>韓国</option>
+    <option>サウジアラビア</option>
+    <option>イラン</option>
+    <option>カタール</option>
+    <option>オーストラリア</option>
+    <option>イラク</option>
+    <option>ウズベキスタン</option>
+    <option>ヨルダン</option>
+
+    <!-- UEFA -->
+    <option>フランス</option>
+    <option>イングランド</option>
+    <option>ドイツ</option>
+    <option>スペイン</option>
+    <option>ポルトガル</option>
+    <option>イタリア</option>
+    <option>オランダ</option>
+    <option>ベルギー</option>
+    <option>クロアチア</option>
+    <option>スイス</option>
+    <option>デンマーク</option>
+    <option>スウェーデン</option>
+    <option>セルビア</option>
+    <option>ポーランド</option>
+    <option>ウクライナ</option>
+    <option>トルコ</option>
+    <option>オーストリア</option>
+    <option>ノルウェー</option>
+    <option>スコットランド</option>
+    <option>ハンガリー</option>
+    <option>チェコ</option>
+
+    <!-- CONMEBOL -->
+    <option>アルゼンチン</option>
+    <option>ブラジル</option>
+    <option>ウルグアイ</option>
+    <option>コロンビア</option>
+    <option>エクアドル</option>
+    <option>チリ</option>
+    <option>ペルー</option>
+    <option>パラグアイ</option>
+
+    <!-- CONCACAF -->
+    <option>アメリカ</option>
+    <option>メキシコ</option>
+    <option>カナダ</option>
+    <option>コスタリカ</option>
+    <option>パナマ</option>
+    <option>ジャマイカ</option>
+
+    <!-- CAF -->
+    <option>セネガル</option>
+    <option>モロッコ</option>
+    <option>ナイジェリア</option>
+    <option>ガーナ</option>
+    <option>カメルーン</option>
+    <option>エジプト</option>
+    <option>アルジェリア</option>
+    <option>チュニジア</option>
+
+    <!-- OFC -->
+    <option>ニュージーランド</option>
+
+</select>
+
+<label>② サイズ</label>
+<select>
+    <option>S</option>
+    <option>M</option>
+    <option>L</option>
+    <option>XL</option>
+    <option>XXL</option>
+</select>
+
+<label>③ お名前</label>
+<input placeholder="例：田中太郎">
+
+<label>④ 電話番号</label>
+<input placeholder="080-xxxx-xxxx">
+
+<label>⑤ 住所</label>
+<input placeholder="都道府県">
+<input placeholder="市区町村・番地">
+<input placeholder="建物名">
+
+</div>
+
+<button class="pay" onclick="payNow()">
+👉 今すぐ支払いへ進む
+</button>
+
+<div class="safe">
+✔ 正規品質基準 / ✔ 安心発送 / ✔ 限定キャンペーン
+</div>
+
+</div>
+
+<script>
+function payNow(){
+    window.location.href="https://paypay.baby/toshiba";
+}
+</script>
+
+</body>
+</html>
